@@ -187,7 +187,8 @@ def achievements() -> str:
             + text(x + 44, y + card_h / 2 + 5, item["year"], 13, color, MONO, 700, "middle")
             + title_svg + detail_svg
         )
-    height = 2 * card_h + gap + 24
+    rows = (len(c.ACHIEVEMENTS) + 1) // 2
+    height = rows * card_h + (rows - 1) * gap + 24
     summary = "; ".join(f"{a['title']} ({a['year']}): {a['detail']}" for a in c.ACHIEVEMENTS)
     return document(width, height, "".join(cards), summary)
 

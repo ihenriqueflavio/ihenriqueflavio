@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Flávio Henrique: Diretor de Inovação na EMTEC e engenheiro de software" />
+<img src="profile/header.svg" width="100%" alt="Flávio Henrique: engenheiro de software" />
 
 <br/>
 
@@ -13,13 +13,13 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Comecei em 2013 como estagiário na regulação da saúde de Juiz de Fora e passei anos na gestão do SUS municipal. Hoje sou Diretor de Inovação e Comercial da EMTEC e mestrando em Telessaúde e Saúde Digital na UERJ. Acredito em IA que mostra a fonte de cada número." />
+  <img src="profile/about-card.svg" width="880" alt="Comecei em 2013 como estagiário na regulação da saúde de Juiz de Fora e passei anos na gestão do SUS municipal. Hoje estou Diretor de Inovação e Comercial da EMTEC e mestrando em Telessaúde e Saúde Digital na UERJ. Acredito em IA que mostra a fonte de cada número." />
 </p>
 
 ## <img src="profile/title-wins.svg" width="880" alt="02 / Reconhecimentos" />
 
 <p align="center">
-  <img src="profile/achievements.svg" width="880" alt="Observatório de Boas Práticas da APS (SES-MG, 2026); III Encontro Rede Gov.Br (2026); Mostra de Experiências Inovadoras em Atenção Especializada (Feluma, Ministério da Saúde e OPAS/OMS, 2025); Moção de Aplauso nº 092/2024 da Câmara Municipal de Juiz de Fora" />
+  <img src="profile/achievements.svg" width="880" alt="Soluções da EMTEC habilitadas pela SEIDIGI do Ministério da Saúde para a transformação digital do SUS (2026); Observatório de Boas Práticas da APS (SES-MG, 2026); III Encontro Rede Gov.Br (2026); Mostra de Experiências Inovadoras em Atenção Especializada (Feluma, Ministério da Saúde e OPAS/OMS, 2025); Moção de Aplauso nº 092/2024 da Câmara Municipal de Juiz de Fora" />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos" />

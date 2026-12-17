@@ -67,6 +67,19 @@ class AssetsTest(unittest.TestCase):
                 root = ET.fromstring(svg)
                 self.assertTrue(root.find("{http://www.w3.org/2000/svg}title").text.strip())
 
+    def test_achievements_grid_grows_with_odd_number_of_items(self):
+        import content
+        original = content.ACHIEVEMENTS
+        try:
+            content.ACHIEVEMENTS = original[:1]
+            one_row = ET.fromstring(gen_assets.achievements()).get("height")
+            content.ACHIEVEMENTS = original[:1] * 5
+            three_rows = ET.fromstring(gen_assets.achievements()).get("height")
+        finally:
+            content.ACHIEVEMENTS = original
+        self.assertEqual(int(one_row), 136)
+        self.assertEqual(int(three_rows), 3 * 112 + 2 * 18 + 24)
+
     def test_typing_clip_key_times_are_monotonic_from_zero_to_one(self):
         for index in range(4):
             clip = gen_assets.typing_clip(index, 4, 300, 14)

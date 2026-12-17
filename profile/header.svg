@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img">
-<title>Flávio Henrique: Diretor de Inovação na EMTEC e engenheiro de software</title>
+<title>Flávio Henrique: engenheiro de software</title>
 <defs>
   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
     <path d="M28 0H0V28" fill="none" stroke="#34d399" stroke-opacity=".06"/>
@@ -20,7 +20,7 @@
 <g clip-path="url(#reveal)"><text x="58" y="150" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="70" font-weight="800" fill="url(#nameFill)" text-anchor="start" letter-spacing="-2">Flávio Henrique</text></g>
 <rect x="62" y="170" width="0" height="4" rx="2" fill="#34d399"><animate attributeName="width" from="0" to="120" dur=".9s" begin=".9s" fill="freeze"/></rect>
 <rect x="188" y="170" width="0" height="4" rx="2" fill="#fbbf24"><animate attributeName="width" from="0" to="36" dur=".6s" begin="1.3s" fill="freeze"/></rect>
-<text x="62" y="206" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" font-weight="600" fill="#34d399" text-anchor="start" letter-spacing="2">DIRETOR DE INOVAÇÃO · EMTEC  /  ENGENHEIRO DE SOFTWARE</text>
+<text x="62" y="206" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" font-weight="600" fill="#34d399" text-anchor="start" letter-spacing="2">ENGENHEIRO DE SOFTWARE</text>
 <text x="64" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#fbbf24" text-anchor="start" >›</text>
 <g clip-path="url(#type0)"><text x="96" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="19" font-weight="400" fill="#e8eeec" text-anchor="start" >lendo 1.906 normas da saúde com IA</text></g><g clip-path="url(#type1)"><text x="96" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="19" font-weight="400" fill="#e8eeec" text-anchor="start" >abrindo as filas do SUS ao cidadão</text></g><g clip-path="url(#type2)"><text x="96" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="19" font-weight="400" fill="#e8eeec" text-anchor="start" >tramitando processos públicos com IA</text></g><g clip-path="url(#type3)"><text x="96" y="250" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="19" font-weight="400" fill="#e8eeec" text-anchor="start" >levando protótipos de IA à produção</text></g>
 <text x="64" y="292" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="400" fill="#7b8a85" text-anchor="start" letter-spacing="2.5">GOVTECH · IA APLICADA · SAÚDE DIGITAL · SUS</text>

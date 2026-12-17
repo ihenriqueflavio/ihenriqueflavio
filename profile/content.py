@@ -7,9 +7,9 @@ o painel do MAPE.IA (16/12/2026) e o repositório da dissertação.
 USER = "ihenriqueflavio"
 NAME = "Flávio Henrique"
 CITY = "Juiz de Fora, MG"
-ROLE_LINE = "DIRETOR DE INOVAÇÃO · EMTEC  /  ENGENHEIRO DE SOFTWARE"
+ROLE_LINE = "ENGENHEIRO DE SOFTWARE"
 FOCUS_LINE = "GOVTECH · IA APLICADA · SAÚDE DIGITAL · SUS"
-HEADER_ALT = "Flávio Henrique: Diretor de Inovação na EMTEC e engenheiro de software"
+HEADER_ALT = "Flávio Henrique: engenheiro de software"
 MOTTO ="Acredito em IA que mostra a fonte de cada número."
 
 TYPED_LINES = [
@@ -29,7 +29,7 @@ CODE_LINES = [
 
 ABOUT = (
     "Comecei em 2013 como estagiário na regulação da saúde de Juiz de Fora e passei anos "
-    "na gestão do SUS municipal. Hoje sou Diretor de Inovação e Comercial da EMTEC, a "
+    "na gestão do SUS municipal. Hoje estou Diretor de Inovação e Comercial da EMTEC, a "
     "empresa pública de tecnologia da cidade, e mestrando em Telessaúde e Saúde Digital "
     "na UERJ. Desenho a arquitetura, escrevo o código e coloco IA em produção no setor público."
 )
@@ -41,6 +41,12 @@ ABOUT_METRICS = [
 ]
 
 ACHIEVEMENTS = [
+    {
+        "year": "2026",
+        "title": "Ministério da Saúde · SEIDIGI",
+        "detail": "Soluções da EMTEC habilitadas para a transformação digital do SUS",
+        "color": "sky",
+    },
     {
         "year": "2026",
         "title": "Observatório de Boas Práticas da APS",
