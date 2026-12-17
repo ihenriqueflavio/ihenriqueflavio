@@ -61,6 +61,12 @@ ACHIEVEMENTS = [
     },
     {
         "year": "2025",
+        "title": "20ª Mostra Brasil, aqui tem SUS · CONASEMS",
+        "detail": "BuscaSaudeJF e MAPE.IA, de minha autoria, apresentados no Congresso Nacional",
+        "color": "amber",
+    },
+    {
+        "year": "2025",
         "title": "Experiências Inovadoras em Atenção Especializada",
         "detail": "BuscaSaudeJF selecionado · Feluma, Ministério da Saúde e OPAS/OMS",
         "color": "sky",
@@ -70,6 +76,12 @@ ACHIEVEMENTS = [
         "title": "Moção de Aplauso nº 092/2024",
         "detail": "Câmara Municipal de Juiz de Fora",
         "color": "coral",
+    },
+    {
+        "year": "2023",
+        "title": "XXXVII Congresso CONASEMS",
+        "detail": "Expositor na feira do Congresso Nacional de Secretarias Municipais de Saúde",
+        "color": "emerald",
     },
 ]
 

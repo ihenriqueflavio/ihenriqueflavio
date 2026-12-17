@@ -19,7 +19,7 @@
 ## <img src="profile/title-wins.svg" width="880" alt="02 / Reconhecimentos" />
 
 <p align="center">
-  <img src="profile/achievements.svg" width="880" alt="Soluções da EMTEC habilitadas pela SEIDIGI do Ministério da Saúde para a transformação digital do SUS (2026); Observatório de Boas Práticas da APS (SES-MG, 2026); III Encontro Rede Gov.Br (2026); Mostra de Experiências Inovadoras em Atenção Especializada (Feluma, Ministério da Saúde e OPAS/OMS, 2025); Moção de Aplauso nº 092/2024 da Câmara Municipal de Juiz de Fora" />
+  <img src="profile/achievements.svg" width="880" alt="Soluções da EMTEC habilitadas pela SEIDIGI do Ministério da Saúde para a transformação digital do SUS (2026); Observatório de Boas Práticas da APS (SES-MG, 2026); III Encontro Rede Gov.Br (2026); BuscaSaudeJF e MAPE.IA, de autoria de Flávio Henrique, apresentados na 20ª Mostra Brasil, aqui tem SUS do Congresso CONASEMS (2025); Mostra de Experiências Inovadoras em Atenção Especializada (Feluma, Ministério da Saúde e OPAS/OMS, 2025); Moção de Aplauso nº 092/2024 da Câmara Municipal de Juiz de Fora; expositor no XXXVII Congresso CONASEMS (2023)" />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos" />
