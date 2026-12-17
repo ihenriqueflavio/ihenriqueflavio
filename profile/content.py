@@ -5,6 +5,10 @@ o painel do MAPE.IA (16/12/2026) e o repositório da dissertação.
 """
 
 USER = "ihenriqueflavio"
+MAPEIA_VIDEO_URL = (
+    "https://emtecjf.com.br/videos/"
+    "mape-ia-inteligencia-artificial-para-transformar-informacoes-em-oportunidades-pa-fee6f4"
+)
 NAME = "Flávio Henrique"
 CITY = "Juiz de Fora, MG"
 ROLE_LINE = "ENGENHEIRO DE SOFTWARE"
@@ -97,7 +101,7 @@ PROJECTS = [
             "município e confronta com o que foi pago. Nenhum número sem a fonte."
         ),
         "stack": ["TypeScript", "Node", "LLM", "OpenSearch"],
-        "url": "https://emtecjf.com.br/produtos-servicos/6aea542244fd92d65144a5aa",
+        "url": MAPEIA_VIDEO_URL,
     },
     {
         "slug": "govdoqui",
@@ -164,6 +168,19 @@ PROJECTS = [
         "stack": ["Lei 13.303", "Parcerias", "GovTech"],
         "url": "https://emtecjf.com.br",
     },
+    {
+        "slug": "videos",
+        "name": "EMTEC em Vídeos",
+        "kicker": "AUDIOVISUAL · AGENTES DE IA",
+        "status": "NO AR",
+        "metric": "EMTEC + LinkedIn",
+        "summary": (
+            "Cuido de todo o audiovisual da EMTEC e do meu LinkedIn: estratégia, roteiro e "
+            "edição, com agentes de IA acelerando cada etapa da produção."
+        ),
+        "stack": ["Agentes de IA", "Roteiro", "Motion", "Marketing"],
+        "url": "https://emtecjf.com.br/videos",
+    },
 ]
 
 TIMELINE = [
@@ -185,4 +202,12 @@ SECTIONS = {
     "stack": ("05", "cat stack.json", "TECNOLOGIAS"),
     "stats": ("06", "gh status", "ATIVIDADE"),
     "contact": ("07", "./contato.sh", "CONTATO"),
+}
+
+VIDEO = {
+    "url": MAPEIA_VIDEO_URL,
+    "image": "mapeia-video.jpg",
+    "kicker": "VÍDEO · 0:54",
+    "title": "MAPE.IA em menos de um minuto",
+    "caption": "Roteiro e edição feitos por mim, com agentes de IA",
 }

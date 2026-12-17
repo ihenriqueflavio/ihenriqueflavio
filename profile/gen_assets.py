@@ -1,4 +1,5 @@
 """Gera os SVGs estáticos do perfil (cabeçalho, seções, cards) a partir de content.py."""
+import base64
 from pathlib import Path
 
 import content as c
@@ -258,6 +259,32 @@ def timeline() -> str:
     return document(width, height, body, summary)
 
 
+def video_feature() -> str:
+    """Prévia clicável do vídeo: a miniatura vai embutida, porque SVG em <img> não carrega URL externa.
+
+    O texto fica numa faixa abaixo da imagem, para não disputar com as legendas gravadas no vídeo.
+    """
+    width, image_h, band_h = 880, 462, 96
+    height = image_h + band_h
+    data = base64.b64encode((OUT / c.VIDEO["image"]).read_bytes()).decode()
+    cx, cy = round(width * 0.8), round(image_h / 2)
+    body = f"""<defs><clipPath id="frame"><rect width="{width}" height="{height}" rx="14"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="{width}" height="{height}" fill="{PANEL}"/>
+<image href="data:image/jpeg;base64,{data}" width="{width}" height="{image_h}" preserveAspectRatio="xMidYMid slice"/>
+<rect y="{image_h}" width="{width}" height="2" fill="{EMERALD}"/>
+</g>
+<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" fill="none" stroke="{BORDER}"/>
+<circle cx="{cx}" cy="{cy}" r="38" fill="none" stroke="{EMERALD}" stroke-opacity=".6"><animate attributeName="r" values="38;56;38" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0;.6" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="{cx}" cy="{cy}" r="38" fill="{EMERALD}"/>
+<path d="M{cx - 11} {cy - 17} L{cx + 19} {cy} L{cx - 11} {cy + 17} Z" fill="{BG}"/>
+{text(32, image_h + 30, c.VIDEO["kicker"], 12, EMERALD, MONO, 700, "start", 'letter-spacing="2.5"')}
+{text(32, image_h + 62, c.VIDEO["title"], 26, TEXT, SANS, 800)}
+{text(32, image_h + 84, c.VIDEO["caption"], 13.5, BODY)}
+{text(width - 32, image_h + 62, "assistir ↗", 14, AMBER, MONO, 700, "end")}"""
+    return document(width, height, body, f"{c.VIDEO['title']}. {c.VIDEO['caption']}.")
+
+
 def footer() -> str:
     width, height = 1200, 110
     body = (
@@ -279,6 +306,7 @@ def build() -> dict[str, str]:
         "achievements.svg": achievements(),
         "timeline.svg": timeline(),
         "footer.svg": footer(),
+        "video-mapeia.svg": video_feature(),
     }
     files.update({f"title-{key}.svg": section_title(*value) for key, value in c.SECTIONS.items()})
     files.update({f"project-{p['slug']}.svg": project_card(p) for p in c.PROJECTS})

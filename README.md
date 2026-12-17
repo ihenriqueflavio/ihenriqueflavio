@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/ihenriqueflavio"><img src="https://img.shields.io/badge/LINKEDIN-111816?style=for-the-badge&labelColor=111816" alt="LinkedIn" /></a>
-<a href="https://emtecjf.com.br/produtos-servicos/6aea542244fd92d65144a5aa"><img src="https://img.shields.io/badge/CONHE%C3%87A%20O%20MAPE.IA-34d399?style=for-the-badge&logo=googlegemini&logoColor=0b0f0e" alt="Conheça o MAPE.IA" /></a>
+<a href="https://emtecjf.com.br/videos/mape-ia-inteligencia-artificial-para-transformar-informacoes-em-oportunidades-pa-fee6f4"><img src="https://img.shields.io/badge/%E2%96%B6%20ASSISTA%20AO%20MAPE.IA-34d399?style=for-the-badge&labelColor=34d399" alt="Assista ao vídeo do MAPE.IA" /></a>
 <a href="https://www.govdoqui.com.br"><img src="https://img.shields.io/badge/GOVDOQUI-111816?style=for-the-badge&logo=googledocs&logoColor=fbbf24" alt="GovDoqui" /></a>
 
 </div>
@@ -25,13 +25,20 @@
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos" />
 
 <p align="center">
-  <a href="https://emtecjf.com.br/produtos-servicos/6aea542244fd92d65144a5aa"><img src="profile/project-mapeia.svg" width="49%" alt="MAPE.IA: IA que acompanha os recursos da saúde destinados ao município" /></a>
+  <a href="https://emtecjf.com.br/videos/mape-ia-inteligencia-artificial-para-transformar-informacoes-em-oportunidades-pa-fee6f4"><img src="profile/project-mapeia.svg" width="49%" alt="MAPE.IA: IA que acompanha os recursos da saúde destinados ao município" /></a>
   <a href="https://www.govdoqui.com.br"><img src="profile/project-govdoqui.svg" width="49%" alt="GovDoqui: tramitação de documentos públicos com IA" /></a>
   <a href="https://buscasaudejf.pjf.mg.gov.br"><img src="profile/project-buscasaude.svg" width="49%" alt="BuscaSaudeJF: transparência das filas do SUS" /></a>
   <img src="profile/project-infoco.svg" width="49%" alt="inFoco: vigilância participativa da dengue, projeto do mestrado na UERJ" />
   <a href="https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=86032"><img src="profile/project-pronto.svg" width="49%" alt="PRONTO!: prontuário eletrônico da rede municipal de saúde" /></a>
   <a href="https://emtecjf.com.br"><img src="profile/project-edital.svg" width="49%" alt="Edital de Oportunidades da EMTEC: inovação aberta com a empresa pública" /></a>
+  <a href="https://emtecjf.com.br/videos"><img src="profile/project-videos.svg" width="49%" alt="EMTEC em Vídeos: todo o audiovisual da EMTEC e do meu LinkedIn, com agentes de IA" /></a>
 </p>
+
+<p align="center">
+  <a href="https://emtecjf.com.br/videos/mape-ia-inteligencia-artificial-para-transformar-informacoes-em-oportunidades-pa-fee6f4"><img src="profile/video-mapeia.svg" width="880" alt="Assista: MAPE.IA em menos de um minuto. Roteiro e edição feitos por mim, com agentes de IA" /></a>
+</p>
+
+<p align="center"><sub>▶ <a href="https://emtecjf.com.br/videos/mape-ia-inteligencia-artificial-para-transformar-informacoes-em-oportunidades-pa-fee6f4">Vídeo do MAPE.IA</a> · <a href="https://emtecjf.com.br/produtos-servicos/6aea542244fd92d65144a5aa">página do produto</a> · <a href="https://emtecjf.com.br/videos">todos os vídeos da EMTEC</a></sub></p>
 
 <p align="center"><sub>🔒 O código destes projetos é privado: são sistemas de governo ou produtos em desenvolvimento. Os cards levam às páginas públicas.</sub></p>
 
@@ -57,7 +64,7 @@
 <kbd>React</kbd> <kbd>Vite</kbd> <kbd>Ant Design</kbd> <kbd>Tailwind</kbd> <kbd>TanStack Query</kbd> <kbd>Leaflet</kbd> <kbd>Recharts</kbd>
 
 ◆ **IA APLICADA**<br>
-<kbd>LLMs (Claude, OpenAI)</kbd> <kbd>Ollama</kbd> <kbd>llama.cpp</kbd> <kbd>Extração de documentos</kbd> <kbd>ONNX Runtime</kbd> <kbd>Machine Learning</kbd>
+<kbd>LLMs (Claude, OpenAI)</kbd> <kbd>Ollama</kbd> <kbd>llama.cpp</kbd> <kbd>Extração de documentos</kbd> <kbd>ONNX Runtime</kbd> <kbd>Machine Learning</kbd> <kbd>Agentes de IA para vídeo</kbd>
 
 ◆ **SAÚDE DIGITAL**<br>
 <kbd>SUS</kbd> <kbd>HL7 FHIR</kbd> <kbd>Regulação assistencial</kbd> <kbd>Prontuário eletrônico</kbd> <kbd>Telessaúde</kbd>
