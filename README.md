@@ -25,20 +25,17 @@
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos" />
 
 <p align="center">
-  <a href="https://emtecjf.com.br/videos/mape-ia-inteligencia-artificial-para-transformar-informacoes-em-oportunidades-pa-fee6f4"><img src="profile/project-mapeia.svg" width="49%" alt="MAPE.IA: IA que acompanha os recursos da saúde destinados ao município" /></a>
+  <a href="https://emtecjf.com.br/produtos-servicos/6aea542244fd92d65144a5aa"><img src="profile/project-mapeia.svg" width="49%" alt="MAPE.IA: IA que acompanha os recursos da saúde destinados ao município" /></a>
   <a href="https://www.govdoqui.com.br"><img src="profile/project-govdoqui.svg" width="49%" alt="GovDoqui: tramitação de documentos públicos com IA" /></a>
   <a href="https://buscasaudejf.pjf.mg.gov.br"><img src="profile/project-buscasaude.svg" width="49%" alt="BuscaSaudeJF: transparência das filas do SUS" /></a>
   <img src="profile/project-infoco.svg" width="49%" alt="inFoco: vigilância participativa da dengue, projeto do mestrado na UERJ" />
   <a href="https://www.pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=86032"><img src="profile/project-pronto.svg" width="49%" alt="PRONTO!: prontuário eletrônico da rede municipal de saúde" /></a>
   <a href="https://emtecjf.com.br"><img src="profile/project-edital.svg" width="49%" alt="Edital de Oportunidades da EMTEC: inovação aberta com a empresa pública" /></a>
-  <a href="https://emtecjf.com.br/videos"><img src="profile/project-videos.svg" width="49%" alt="EMTEC em Vídeos: todo o audiovisual da EMTEC e do meu LinkedIn, com agentes de IA" /></a>
+  <a href="https://emtecjf.com.br/videos/mape-ia-inteligencia-artificial-para-transformar-informacoes-em-oportunidades-pa-fee6f4"><img src="profile/video-mapeia.svg" width="49%" alt="Vídeo de 0:54: MAPE.IA em 54 segundos" /></a>
+  <a href="https://emtecjf.com.br/videos/emtec-nao-e-revenda-ccd2d8"><img src="profile/video-revenda.svg" width="49%" alt="Vídeo de 2:11: EMTEC não é revenda!, o Edital de Oportunidades de Negócio explicado" /></a>
 </p>
 
-<p align="center">
-  <a href="https://emtecjf.com.br/videos/mape-ia-inteligencia-artificial-para-transformar-informacoes-em-oportunidades-pa-fee6f4"><img src="profile/video-mapeia.svg" width="880" alt="Assista: MAPE.IA em menos de um minuto. Roteiro e edição feitos por mim, com agentes de IA" /></a>
-</p>
-
-<p align="center"><sub>▶ <a href="https://emtecjf.com.br/videos/mape-ia-inteligencia-artificial-para-transformar-informacoes-em-oportunidades-pa-fee6f4">Vídeo do MAPE.IA</a> · <a href="https://emtecjf.com.br/produtos-servicos/6aea542244fd92d65144a5aa">página do produto</a> · <a href="https://emtecjf.com.br/videos">todos os vídeos da EMTEC</a></sub></p>
+<p align="center"><sub>🎬 Cuido de todo o audiovisual da EMTEC e do meu LinkedIn, da estratégia à edição, com agentes de IA · <a href="https://emtecjf.com.br/videos">todos os vídeos</a></sub></p>
 
 <p align="center"><sub>🔒 O código destes projetos é privado: são sistemas de governo ou produtos em desenvolvimento. Os cards levam às páginas públicas.</sub></p>
 

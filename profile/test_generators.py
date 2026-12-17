@@ -80,6 +80,16 @@ class AssetsTest(unittest.TestCase):
         self.assertEqual(int(one_row), 136)
         self.assertEqual(int(three_rows), 3 * 112 + 2 * 18 + 24)
 
+    def test_video_cards_embed_thumbnail_and_close_the_project_grid(self):
+        for video in gen_assets.c.VIDEOS:
+            svg = gen_assets.video_card(video)
+            ET.fromstring(svg)
+            self.assertIn("data:image/jpeg;base64,", svg)
+            self.assertNotIn('href="http', svg)
+            self.assertTrue(0 <= video["shade"] < 1)
+        cards = len(gen_assets.c.PROJECTS) + len(gen_assets.c.VIDEOS)
+        self.assertEqual(cards % 2, 0, "a grade de dois em dois não pode ficar com card sozinho")
+
     def test_typing_clip_key_times_are_monotonic_from_zero_to_one(self):
         for index in range(4):
             clip = gen_assets.typing_clip(index, 4, 300, 14)

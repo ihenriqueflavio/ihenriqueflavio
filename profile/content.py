@@ -168,19 +168,6 @@ PROJECTS = [
         "stack": ["Lei 13.303", "Parcerias", "GovTech"],
         "url": "https://emtecjf.com.br",
     },
-    {
-        "slug": "videos",
-        "name": "EMTEC em Vídeos",
-        "kicker": "AUDIOVISUAL · AGENTES DE IA",
-        "status": "NO AR",
-        "metric": "EMTEC + LinkedIn",
-        "summary": (
-            "Cuido de todo o audiovisual da EMTEC e do meu LinkedIn: estratégia, roteiro e "
-            "edição, com agentes de IA acelerando cada etapa da produção."
-        ),
-        "stack": ["Agentes de IA", "Roteiro", "Motion", "Marketing"],
-        "url": "https://emtecjf.com.br/videos",
-    },
 ]
 
 TIMELINE = [
@@ -204,10 +191,24 @@ SECTIONS = {
     "contact": ("07", "./contato.sh", "CONTATO"),
 }
 
-VIDEO = {
-    "url": MAPEIA_VIDEO_URL,
-    "image": "mapeia-video.jpg",
-    "kicker": "VÍDEO · 0:54",
-    "title": "MAPE.IA em menos de um minuto",
-    "caption": "Roteiro e edição feitos por mim, com agentes de IA",
-}
+VIDEOS_URL = "https://emtecjf.com.br/videos"
+VIDEOS = [
+    {
+        "slug": "mapeia",
+        "url": MAPEIA_VIDEO_URL,
+        "image": "mapeia-video.jpg",
+        "shade": 0.35,
+        "duration": "0:54",
+        "title": "MAPE.IA em 54 segundos",
+        "caption": "O dinheiro da saúde que cada cidade tem a receber",
+    },
+    {
+        "slug": "revenda",
+        "url": "https://emtecjf.com.br/videos/emtec-nao-e-revenda-ccd2d8",
+        "image": "revenda-video.jpg",
+        "shade": 0.72,
+        "duration": "2:11",
+        "title": "EMTEC não é revenda!",
+        "caption": "O Edital de Oportunidades de Negócio explicado",
+    },
+]
